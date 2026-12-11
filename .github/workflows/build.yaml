@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Log in to the Container registry
-        uses: docker/login-action@d3b9cdfa580156c018ca5e745c1bf653d8ea46b5
+        uses: docker/login-action@d07b870523fba3075ee6323a6332c990e4ec6017
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
